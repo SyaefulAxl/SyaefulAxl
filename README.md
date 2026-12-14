@@ -24,10 +24,10 @@ IT Manager at **Texcoms Worldwide** (Bandung, Indonesia), leading IT operations,
 
 🌍 **Open to remote work with international clients** — English-first, based in Bandung (UTC+7).
 
-## 🏆 Flagship products
+## 🏆 Selected platforms
 
-- **ALICE** — WhatsApp CRM on steroids: reads normal WhatsApp and groups, with extra features on top. Praised by Texcoms' investor/commissioner for how much it helps the business. *(private)*
-- **SAZAI** — *Syaeful Aziz Zulkifli AI*: my solo-entrepreneur AI product line — agents, RAG knowledge hubs, browser automation, transcription. *(private)*
+- **WhatsApp CRM platform (ALICE)** — reads normal WhatsApp and groups, praised by Texcoms investor/commissioner Mr. Thaker. *(private)*
+- **SAZAI** — Syaeful Aziz Zulkifli AI: AI solutions, ideas and strategy from Syaeful. *(private)*
 - **TexIQ** — yarn market price index at [texiq.texcomsworldwide.com](https://texiq.texcomsworldwide.com), my first serverless build on AWS Lambda + S3 + Cloudflare.
 - **STNG** — internal ERP built solo with Java, Spring Boot, Angular, Keycloak, PostgreSQL. *(private)*
 - **Meliyah** — Next.js storefront for my wife's shop, [meliyah.market](https://meliyah.market).
